@@ -1,7 +1,10 @@
-Welcome to the CNNApproximation wiki!
+# Approximate Computing of CNN on FPGA
+
+#Introduction
 
 With increasing scale of Deep Neural Networks as seen by the size of state-of-art architectures like VGG16 (533MB), VGG19 (574MB) and ConvNet (682 Million Weights), the computations within these networks are power hungry and memory reliant in nature. Approximate Computing is a domain of computing where selective approximations are performed on the computations with a small compromise in the accuracy of the network. The approximations provide larger power and energy savings and also secondary memory savings. Utilizing Approximate Computing in Neural Networks has been an active research area. FPGA's yield themselves to approximate computing at a hardware level by allowing the exploration of custom kernels for the desired approximation. In this project, we look to study the tradeoff between accuracy and approximations. We implement the approximate models on an FPGA to obtain Pareto frontiers.
 
+##Milestones
 The anticipated goals for the project are the following:
 1) Software implementation of Neural Network - Done
 We have completed the software implementation for
