@@ -29,3 +29,22 @@ different precisions.
 for different layers
 5) Analyze the results for different precision in the approximation
 design space and obtain Pareto frontiers
+
+##Progress Updates
+
+1) Results obtained for reducing the precision of bits of Fully Connected and Convolutional layers. 
+
+Baseline 32 bits - 98.34%
+10 bits - 98.29%
+8 bits - 98.15%
+6 bits - 96.44%
+
+Hybrid Combinations:
+L1 (5 bits) and other layers at 6 bits - 95.4%
+L1 (4 bits) and other layers at 6 bits - 11.35%
+
+L5 (4 bits) and other layers at 6 bits - 95.91%
+L5 (3 bits) and other layers at 6 bits - 94.95%
+L5 (2 bits) and other layers at 6 bits - 94.65%
+
+2) Hardware implementation of fully connected layers completed 
