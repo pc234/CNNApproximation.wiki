@@ -30,7 +30,7 @@ for different layers
 5) Analyze the results for different precision in the approximation
 design space and obtain Pareto frontiers
 
-##Progress Updates
+## Progress Updates
 
 1) Results obtained for reducing the precision of bits of Fully Connected and Convolutional layers. 
 
